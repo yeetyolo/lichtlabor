@@ -1,5 +1,5 @@
 # Lichtlabor
 
-Experimentelle Foto-App im Browser: Spaltenscan (Slit-Scan), Fokus-Belichtung, Zeitversatz, Scanlinie.
+Experimentelle Kamera-App (PWA): Spaltenscan, Fokus-Belichtung, Zeitversatz, Scanlinie.
 
-Live: https://yeetyolo.github.io/lichtlabor/
+Öffnen: https://yeetyolo.github.io/lichtlabor/ und im Browser-Menü „Zum Startbildschirm hinzufügen“ wählen. Danach läuft sie wie eine App, auch offline.
